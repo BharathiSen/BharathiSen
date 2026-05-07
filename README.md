@@ -60,5 +60,3 @@ Backend service that allows multiple organizations to manage tasks/orders with r
 * Email: [bharathisenthilkumar28@gmail.com](mailto:bharathisenthilkumar28@gmail.com)
 * LinkedIn: [https://www.linkedin.com/in/bharathisenthilkumar28/](https://www.linkedin.com/in/bharathisenthilkumar28/)
 * Medium: [https://medium.com/@bharathisenthilkumar28](https://medium.com/@bharathisenthilkumar28)
-
-> “Build systems that scale, fail gracefully, and solve meaningful problems.”
