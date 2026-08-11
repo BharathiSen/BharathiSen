@@ -3,7 +3,7 @@
   <img src="hero.gif" alt="Hero banner" style="max-width:100%;width:960px;height:auto;border-radius:12px;box-shadow:0 10px 30px rgba(2,6,23,0.45);" />
 </div>
 
-I am a pre-final year Electronics and Communication Engineering student at Chennai Institute of Technology, passionate about building scalable backend systems, cloud-native applications, and AI-integrated platforms. My work focuses on distributed systems, API reliability, and intelligent cloud infrastructure.
+I am a final year Electronics and Communication Engineering student at Chennai Institute of Technology, passionate about building scalable backend systems, cloud-native applications, and AI-integrated platforms. My work focuses on distributed systems, API reliability, and intelligent cloud infrastructure.
 
 ## 🚀 About Me
 
