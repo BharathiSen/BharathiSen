@@ -1,7 +1,7 @@
 ![Hero banner](hero.gif)
 
-<h1 align="center">Hi, I'm Bharathi Senthilkumar 👋</h1>
-<h3 align="center">AI Engineer · Software Development Engineer · Backend & Full-Stack Developer</h3>
+<h1 align="center">I'm Bharathi Senthilkumar </h1>
+<h3 align="center">AI Engineer · Backend & Full-Stack Developer</h3>
 
 <p align="center">
 Building reliable, AI-integrated backend systems - from concurrent API infrastructure to LLM-powered insights.
