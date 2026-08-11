@@ -87,7 +87,7 @@ AI engineering platform that treats every agent run as a **durable, inspectable,
 
 **Stack:** Next.js · React · FastAPI · PostgreSQL + pgvector · Redis · LangGraph · Docker Compose · Cloudflare Workers · Render
 
-🔗 [GitHub Repo](#)
+🔗 [Live Demo](https://orchestra.bharathis-ece2023.workers.dev/login) · [GitHub Repo](https://github.com/BharathiSen/Orchestra)
 
 ### 🔹 CodeAtlas
 AI-powered repository intelligence platform that turns an unfamiliar codebase into **navigable, grounded intelligence** — every answer is anchored to real files in the repo, not a generic explanation.
@@ -101,7 +101,7 @@ AI-powered repository intelligence platform that turns an unfamiliar codebase in
 
 **Stack:** Next.js 15 · FastAPI · Redis · Qdrant · Gemini
 
-🔗 [GitHub Repo](#)
+🔗 [GitHub Repo](https://github.com/BharathiSen/codeatlas)
 
 ---
 
